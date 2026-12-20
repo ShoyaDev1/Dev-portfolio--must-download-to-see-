@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(90deg, rgba(2, 0, 121, 0.8) 0%, rgb(103, 169, 231) 100%);
+    margin: 0.5em;
+    padding: 0;
+    font-family: Georgia, sans-serif;
+    color:#FFE9DB
+}
+
+linkbutton,
+a {
+    background-color: rgba(0, 117, 163, 0.795);
+    color: #FFE9DB;
+    border: 3px round rgba(0, 0, 0, 0);
+    padding: 0.005px;
+    margin: 1px;
+    cursor: pointer;
+}
+
+li {
+    color: #FFE9DB;
+}
